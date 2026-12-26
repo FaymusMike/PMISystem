@@ -1,143 +1,165 @@
 
 # 🏛️ ABU Library PMIS
-### Personnel Management Information System for Library Workforce Administration
+### Personnel Management Information System
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Project-Personnel%20Management-1D4ED8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/JavaScript-Vanilla%20JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" />
-  <img src="https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Storage-Browser%20LocalStorage-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Institutional%20Workflow-ABU%20Library-1D4ED8?style=for-the-badge" alt="ABU Library PMIS" />
+  <img src="https://img.shields.io/badge/JavaScript-Vanilla%20JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Storage-LocalStorage-0F766E?style=for-the-badge" alt="LocalStorage" />
 </p>
 
 <p align="center">
-  <strong>A structured personnel-management workspace for library staff records, organisational structure, leave, training, and administrative reporting.</strong>
+  <strong>A personnel administration workspace for managing library staff records, organisational structure, employment history, leave, training and workforce reports.</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/FaymusMike/PMISystem">Source Code</a>
+  <a href="https://github.com/FaymusMike/PMISystem"><strong>Source Code</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/FaymusMike"><strong>Developer Profile</strong></a>
+  &nbsp; · &nbsp;
+  <strong>Live Demo: Deployment URL to be confirmed</strong>
 </p>
 
 ---
 
-## 🧭 Project Overview
+## 📌 About the Project
 
-ABU Library PMIS is a browser-based Personnel Management Information System prototype designed around the administrative structure and workforce-management needs of a university library.
+ABU Library PMIS is a browser-based Personnel Management Information System developed around the workforce administration requirements of a university library.
 
-The application uses Kashim Ibrahim Library at Ahmadu Bello University, Zaria, as its institutional context. It models a library organisation with staff categories, professional ranks, divisions, and units, while providing administrative interfaces for managing personnel-related information.
+The project uses Kashim Ibrahim Library at Ahmadu Bello University, Zaria, as its institutional context. It adapts general personnel-management processes to a library environment in which staff are organised by library, division, unit, staff category and professional rank.
 
-The system brings several personnel-management activities into one interface:
+The system provides a central administrative workspace for maintaining personnel records and reviewing important aspects of staff administration.
 
-- Staff record management
-- Library and organisational structure management
-- Staff classification and rank management
-- Leave record administration
-- Training and professional development records
-- Workforce dashboards and reporting
-- CSV import/export utilities
-- Staff record PDF generation
-- Theme preferences and administrative settings
+Rather than limiting personnel management to a basic employee table, the application brings together staff profiles, organisational assignments, employment history, leave records, professional development, workforce summaries and administrative reporting.
 
-The project demonstrates how a structured administrative workflow can be represented through a focused web application.
+The project was developed as a client-oriented institutional prototype and demonstrates how a specialised administrative workflow can be translated into a structured web application.
 
-> **Project context:** This repository represents a client-oriented prototype. Its institutional context should not be interpreted as evidence of formal university adoption, production deployment, or an official endorsement by Ahmadu Bello University.
+## 🎯 Project Objectives
 
----
+The application is designed around several practical administrative objectives:
 
-## 🎯 The Administrative Problem
+- Organise library personnel information in a structured format.
+- Maintain staff personal and employment records.
+- Represent the hierarchy of libraries, divisions and units.
+- Associate staff with their organisational assignments.
+- Maintain records of employment history.
+- Record and review staff leave.
+- Document training and professional development.
+- Present workforce statistics through a dashboard.
+- Generate filtered administrative reports.
+- Support data import, export and backup operations.
 
-Personnel information in a large institution can become difficult to coordinate when staff details, organisational assignments, leave records, and training information are managed separately.
-
-A library environment also has a distinctive organisational structure. Staff may be grouped by professional category, rank, division, and operational unit.
-
-ABU Library PMIS explores a centralised interface for organising these records and making workforce information easier to review.
-
-| Administrative need | Application response |
-|---|---|
-| Maintain staff information | Staff records module |
-| Organise the library structure | Library, division and unit management |
-| Classify personnel | Staff categories and professional ranks |
-| Track leave records | Leave management |
-| Record staff development | Training management |
-| Understand workforce distribution | Dashboard charts and statistics |
-| Review administrative information | Report generation |
-| Move records between systems | CSV import/export |
-| Produce an individual staff document | PDF staff profile output |
-
----
-
-## ✨ Core Modules & Capabilities
+## ✨ Core Modules
 
 ### 1. Personnel Dashboard
 
-The dashboard provides an administrative overview of the personnel records held in the application.
+The dashboard provides a visual summary of the personnel information maintained by the application.
 
-It presents workforce statistics and visual summaries, including:
+It presents key organisational information, including:
 
 - Total staff records
-- Active employment records
-- Academic librarian category
-- Senior technical staff
-- Junior technical staff
-- Administrative staff
-- Staff distribution by division
+- Library count
+- Division count
+- Unit count
 - Staff distribution by category
+- Staff distribution by division
 - Employment-status distribution
-- Recent activity information
+- Leave-related workforce information
 
-Chart.js is used for selected dashboard visualisations.
+Chart.js is used to present selected workforce distributions through dashboard charts.
+
+The dashboard is intended to help administrators understand the overall personnel structure without having to inspect every individual staff record.
 
 ### 2. Staff Records Management
 
-The staff records module is the central personnel-management area.
+The staff records module is the central operational area of the system.
 
-It supports the presentation and management of staff information, including:
+It supports the creation, viewing, editing and deletion of staff records.
 
-- Staff identification
-- Personal details
-- Employment details
+Staff information is organised into meaningful sections.
+
+**Personal information**
+- Staff identification number
+- Title
+- First name
+- Middle name
+- Surname
+- Gender
+- Date of birth
+- Email
+- Phone number
+- Address
+- Profile photograph
+
+**Employment information**
 - Staff category
-- Professional rank
-- Library assignment
-- Division assignment
-- Unit assignment
+- Rank or designation
+- Employment type
+- First appointment date
+- Current appointment date
+- Confirmation status
 - Employment status
+- Retirement information
+- Promotion-related information
+- Remarks
 
-The interface provides staff search, filtering, pagination, record viewing, editing, and deletion interactions.
+**Professional information**
+- Highest qualification
+- Specialisation
+- Professional membership
 
-### 3. Organisational Structure
+**Organisational assignment**
+- Library
+- Division
+- Unit
 
-The application models the library's organisational hierarchy.
+The staff list provides search and filtering options, including organisational and personnel classifications. Pagination supports easier navigation through the displayed records.
 
-The structure includes:
+### 3. Staff Profile Management
+
+The system provides a detailed staff profile view rather than limiting the administrator to a basic table row.
+
+A staff profile brings together information associated with the individual, including:
+
+- Personal details
+- Employment information
+- Professional classification
+- Library assignment
+- Division and unit
+- Employment history
+- Leave records
+- Training records
+
+The profile also supports PDF generation, allowing an individual personnel profile to be presented as a document.
+
+### 4. Library Structure Management
+
+A distinctive feature of the application is its library-oriented organisational structure.
+
+The system models three connected organisational levels:
 
 ```text
 Library
-  │
-  └── Division
-        │
-        └── Unit
+   └── Division
+         └── Unit
 ```
 
-This allows personnel records to be associated with the relevant organisational area.
+The structure-management interface provides separate areas for managing:
 
-The seeded demonstration structure includes divisions such as:
+- Libraries
+- Divisions
+- Units
 
-- Resource Development
-- Customer Services
-- Resource Processing
-- Reference and Information Services
-- Serials Management
-- Research and Bibliographic Services
-- Human Resources
-- ICT
+Divisions are associated with their parent library, while units are associated with their corresponding division.
 
-Units can be associated with their corresponding divisions.
+This structure allows staff assignments to reflect the organisation's hierarchy rather than relying on a single generic department field.
 
-### 4. Staff Categories & Professional Ranks
+### 5. Staff Categories & Professional Ranks
 
-The application includes configurable staff classification data.
+The application includes configurable personnel classification data.
 
-Examples of staff categories include:
+Staff categories include:
 
 - Academic Librarian
 - Senior Technical Staff
@@ -145,15 +167,45 @@ Examples of staff categories include:
 - Administrative Staff
 - Other
 
-The professional-rank structure includes library-related designations such as University Librarian, Deputy University Librarian, Senior Librarian, Librarian I, Librarian II, Chief Library Officer, and other relevant positions.
+The professional-rank list includes library-related designations such as:
 
-These categories and ranks support personnel classification and reporting.
+- University Librarian
+- Deputy University Librarian
+- Senior Librarian
+- Librarian I
+- Librarian II
+- Chief Library Officer
+- Principal Library Officer
+- Senior Library Officer
+- Library Officer
+- Library Attendant
 
-### 5. Leave Management
+The settings interface allows administrators to add and remove staff categories, ranks and leave types.
 
-The leave-management module provides an interface for recording and reviewing staff leave information.
+This makes the prototype adaptable to different personnel classifications without requiring the application structure to be rewritten.
 
-The current implementation includes fields and records associated with:
+### 6. Employment History
+
+The system maintains employment-history records associated with staff members.
+
+The history information supports the presentation of personnel changes such as promotion and transfer-related records.
+
+This gives the staff profile more context than a single current employment record.
+
+### 7. Leave Management
+
+The leave-management module provides a dedicated interface for recording and reviewing staff leave.
+
+The application includes leave categories such as:
+
+- Annual Leave
+- Study Leave
+- Sick Leave
+- Maternity Leave
+- Paternity Leave
+- Other Leave
+
+Leave records include information such as:
 
 - Staff member
 - Leave type
@@ -162,256 +214,207 @@ The current implementation includes fields and records associated with:
 - Number of days
 - Leave status
 
-The available leave categories include annual, study, sick, maternity, paternity, and other leave types.
+The module supports the administrative recording of leave information. It should not be interpreted as a complete payroll, statutory entitlement or automated leave-accrual engine.
 
-The module supports adding and deleting leave records.
+### 8. Training & Professional Development
 
-It should be understood as a record-management workflow, not a complete statutory leave-entitlement or payroll calculation engine.
+The training module records staff participation in professional development activities.
 
-### 6. Training & Professional Development
-
-The training module records staff development activities.
-
-The information presented includes:
+Training records include:
 
 - Staff member
-- Training or programme name
+- Programme name
 - Organising institution
 - Start date
 - End date
 - Training status
 
-This provides a basic administrative view of staff participation in training and development programmes.
+The information can be viewed through the staff profile and used as part of personnel administration and reporting.
 
-### 7. Administrative Reports
+### 9. Administrative Reports
 
-The reports module provides selectable report types and filtering options.
+The reports module provides a dedicated area for generating personnel-related reports.
 
-The current application includes report categories such as:
+Report categories include:
 
-| Report | Administrative purpose |
+| Report category | Administrative purpose |
 |---|---|
 | Staff Register | Review personnel records |
-| Staff by Library | Group staff by library |
+| Staff by Library | Review library-level distribution |
 | Staff by Division | Review divisional distribution |
 | Staff by Unit | Review unit-level distribution |
-| Staff by Category | Review staff classifications |
-| Staff by Rank | Review professional ranks |
-| Employment Status | Review employment categories |
+| Staff by Category | Review personnel classifications |
+| Staff by Rank | Review professional designations |
+| Employment Status | Review current employment categories |
 | Staff on Leave | Review leave records |
-| Training Report | Review development activities |
-| Retirement/Promotion Overview | Support workforce review |
+| Training Report | Review staff development records |
+| Retirement and Promotion Overview | Support workforce review |
 
-### 8. Data Import & Export
+The report interface provides report selection and filtering options, with output that can be printed or exported.
+
+### 10. CSV Import & Export
 
 The application includes CSV utilities for staff records.
 
-These support:
+The export operation prepares personnel information in a spreadsheet-compatible format.
 
-- Exporting staff records
-- Importing staff data
-- Moving personnel information in a spreadsheet-compatible format
+The import operation reads CSV data and associates recognised staff categories, ranks, divisions and units with the imported records where matching entries are available.
 
-The application also includes PDF generation for individual staff records.
+This supports basic movement of personnel records between the browser application and spreadsheet-based workflows.
 
-The generated documents are based on the data available in the browser application.
+### 11. PDF Generation
 
-### 9. Authentication and Administrative Access
+The system uses HTML-to-PDF generation for selected personnel documents.
 
-The application provides an initial administrator setup screen, login interface, and logout interaction.
+PDF output is available for individual staff profiles and administrative reports.
 
-However, the current authentication mechanism is browser-side demonstration logic. Passwords are stored directly in LocalStorage and are compared in client-side JavaScript.
+### 12. Backup & Restore
 
-It is therefore not suitable for protecting confidential institutional personnel information.
+The settings area includes data-management controls for:
 
----
+- Backing up application records
+- Restoring previously backed-up data
+- Resetting demonstration data
 
-## 🖥️ Application Screenshots
+The backup operation includes personnel and organisational information, including staff, structure, leave and training records.
 
-Use actual screenshots from the running application.
+### 13. Theme & Administrative Settings
 
-<!-- Add screenshot: PMIS dashboard overview -->
-<!-- Add screenshot: Staff records table with filters -->
-<!-- Add screenshot: Staff profile or staff form -->
-<!-- Add screenshot: Library organisational structure -->
+The application includes a theme interaction and settings interface.
+
+Administrators can manage selected configuration lists, update their login details within the browser-based prototype, and access data-management operations.
+
+## 🖥️ Application Preview
+
+Replace these markers with screenshots captured from the actual deployed application.
+
+<!-- Add screenshot: ABU Library PMIS dashboard -->
+<!-- Add screenshot: Staff records and search/filter interface -->
+<!-- Add screenshot: Comprehensive staff profile -->
+<!-- Add screenshot: Library, division and unit management -->
 <!-- Add screenshot: Leave management -->
-<!-- Add screenshot: Training management -->
-<!-- Add screenshot: Reports interface -->
+<!-- Add screenshot: Training and development -->
+<!-- Add screenshot: Administrative reports -->
+<!-- Add screenshot: Settings and backup/restore -->
 
-| Suggested screenshot | What it demonstrates |
+| Screenshot | Recommended focus |
 |---|---|
-| Dashboard | Workforce statistics and charts |
-| Staff records | Search, filters and personnel table |
-| Staff profile | Personnel information structure |
-| Library structure | Library, divisions and units |
-| Leave management | Staff leave records |
-| Training management | Professional development records |
-| Reports | Administrative reporting interface |
-
----
+| Dashboard | Workforce summary and chart visualisations |
+| Staff records | Personnel table, filters and record actions |
+| Staff profile | Personal, employment and professional information |
+| Library structure | Library, division and unit hierarchy |
+| Leave | Staff leave records |
+| Training | Professional development records |
+| Reports | Report selection and generated output |
+| Settings | Configuration and data-management controls |
 
 ## 🔄 Personnel Administration Workflow
 
 ```mermaid
 flowchart TD
-    A([Administrator Opens PMIS]) --> B[Browser Authentication Screen]
-    B --> C[Dashboard]
-    C --> D{Select Administrative Module}
+    A([Open ABU Library PMIS]) --> B[Administrator Login or Initial Setup]
+    B --> C[Personnel Dashboard]
+    C --> D{Select Module}
     D --> E[Staff Records]
     D --> F[Library Structure]
     D --> G[Leave Management]
     D --> H[Training Management]
     D --> I[Reports]
-    E --> J[Create, View, Edit or Delete Staff Record]
-    F --> K[Manage Library, Divisions and Units]
-    G --> L[Create or Review Leave Record]
-    H --> M[Create or Review Training Record]
-    I --> N[Select Report and Apply Filters]
-    J --> O[Update Browser Data Store]
-    K --> O
-    L --> O
-    M --> O
-    N --> P[Display Report Output]
-    O --> C
+    D --> J[Settings]
+    E --> K[Create, View, Edit or Delete Staff]
+    F --> L[Manage Libraries, Divisions and Units]
+    G --> M[Record and Review Leave]
+    H --> N[Record and Review Training]
+    I --> O[Select Report and Apply Filters]
+    J --> P[Manage Configuration and Backups]
+    K --> Q[Save Changes in Browser Storage]
+    L --> Q
+    M --> Q
+    N --> Q
+    P --> Q
+    O --> R[Display or Export Report]
+    Q --> C
 ```
 
-## 🏗️ Organisational Data Model
+## 🏗️ Application Architecture
 
-The system uses linked identifiers to associate staff with their organisational assignments.
-
-```mermaid
-erDiagram
-    LIBRARY ||--o{ DIVISION : contains
-    DIVISION ||--o{ UNIT : contains
-    STAFF_CATEGORY ||--o{ STAFF : classifies
-    RANK ||--o{ STAFF : assigns
-    LIBRARY ||--o{ STAFF : accommodates
-    DIVISION ||--o{ STAFF : assigns
-    UNIT ||--o{ STAFF : assigns
-    STAFF ||--o{ LEAVE_RECORD : has
-    STAFF ||--o{ TRAINING_RECORD : participates_in
-
-    LIBRARY {
-        string id
-        string name
-        string description
-    }
-    DIVISION {
-        string id
-        string libraryId
-        string name
-    }
-    UNIT {
-        string id
-        string divisionId
-        string name
-    }
-    STAFF {
-        string id
-        string staffId
-        string firstName
-        string surname
-        string employmentStatus
-    }
-    STAFF_CATEGORY {
-        string id
-        string name
-    }
-    RANK {
-        string id
-        string name
-    }
-    LEAVE_RECORD {
-        string id
-        string staffId
-        string leaveType
-        string status
-    }
-    TRAINING_RECORD {
-        string id
-        string staffId
-        string programmeName
-        string status
-    }
-```
-
-This diagram describes the logical relationships represented by the application. It is not a claim that the current prototype uses a relational database server.
-
----
-
-## 🏛️ Technical Architecture
-
-The current implementation is a client-side web application. Its interface and application logic are contained in a single HTML file, with browser LocalStorage used to retain application records between visits in the same browser profile.
+The current version is a client-side web application. Its application logic is contained in the main HTML document, while LocalStorage provides browser-based data persistence.
 
 ```mermaid
 flowchart TB
     USER[Administrator]
-    APP[ABU Library PMIS Interface]
-    AUTH[Browser-Side Authentication]
+    UI[ABU Library PMIS Interface]
+    AUTH[Browser-Side Login]
     LOGIC[JavaScript Application Logic]
-    DATA[LocalStorage Data Collections]
-    CHARTS[Chart.js]
-    CSV[CSV Import and Export]
-    PDF[PDF Generation]
-    USER --> APP
-    APP --> AUTH
+    STAFF[Staff and Profile Management]
+    STRUCTURE[Library Structure Management]
+    ADMIN[Leave, Training and Employment History]
+    REPORTS[Dashboard and Reports]
+    STORE[(Browser LocalStorage)]
+    EXPORT[CSV and PDF Utilities]
+
+    USER --> UI
+    UI --> AUTH
     AUTH --> LOGIC
-    LOGIC <--> DATA
-    LOGIC --> CHARTS
-    LOGIC --> CSV
-    LOGIC --> PDF
+    LOGIC --> STAFF
+    LOGIC --> STRUCTURE
+    LOGIC --> ADMIN
+    LOGIC --> REPORTS
+    STAFF <--> STORE
+    STRUCTURE <--> STORE
+    ADMIN <--> STORE
+    REPORTS --> STORE
+    LOGIC --> EXPORT
 ```
 
-### Technology Stack
+## 🧰 Technology Stack
 
 | Technology | Responsibility |
 |---|---|
 | HTML5 | Application structure |
-| CSS3 | Interface styling and responsive layout |
-| JavaScript ES6+ | Application logic and interactions |
+| CSS3 | Interface styling and responsive presentation |
+| JavaScript ES6+ | Application logic and data operations |
 | Bootstrap 5 | Layout and interface components |
 | Bootstrap Icons | Interface iconography |
-| Chart.js | Dashboard charts |
+| Chart.js | Workforce charts |
 | Browser LocalStorage | Prototype data persistence |
-| CSV utilities | Staff data import/export |
-| PDF generation utility | Individual staff document output |
+| html2pdf.js | PDF generation |
+| CSV utilities | Personnel data import and export |
 
----
-
-## 📁 Repository Structure
+## 📂 Project Structure
 
 ```text
 PMISystem/
 │
 ├── index.html
-│   ├── Application layout
-│   ├── Authentication and setup screens
+│   ├── Application interface
+│   ├── Login and initial administrator setup
 │   ├── Dashboard
 │   ├── Staff records
+│   ├── Staff profile
 │   ├── Library structure
+│   ├── Employment history
 │   ├── Leave management
 │   ├── Training management
-│   ├── Reports
+│   ├── Administrative reports
 │   ├── Settings
-│   ├── LocalStorage data operations
+│   ├── LocalStorage operations
 │   ├── Chart.js visualisations
-│   ├── CSV utilities
-│   └── PDF generation
+│   ├── CSV import/export
+│   ├── PDF generation
+│   └── Backup and restore
 │
 └── README.md
 ```
 
-The current project is a single-file prototype. The logical separation in the diagram represents application responsibilities, not separate source modules.
+## ⚙️ Installation & Local Setup
 
----
+### Prerequisites
 
-## ⚙️ Running the Project Locally
-
-### Requirements
-
-- A modern browser
-- A local static web server
-- Internet connectivity for externally loaded frontend libraries
+- Git
+- A modern web browser
+- Visual Studio Code or another code editor
+- A local static development server
 
 ### 1. Clone the repository
 
@@ -419,144 +422,114 @@ The current project is a single-file prototype. The logical separation in the di
 git clone https://github.com/FaymusMike/PMISystem.git
 ```
 
-### 2. Open the project
+### 2. Navigate into the project
 
 ```bash
 cd PMISystem
 ```
 
-### 3. Run the application
+### 3. Open the application
 
-Open `index.html` through a local development server such as VS Code Live Server.
+Open the project folder in Visual Studio Code and launch `index.html` with Live Server.
 
-### 4. Initial setup
+The application loads its frontend libraries through external CDN references, so internet access is required for those resources.
 
-On a fresh browser profile, the application presents an administrator setup flow.
+### 4. Initial administrator setup
 
-The initial account is stored in browser LocalStorage. The application then uses that browser-side record for its demonstration login interaction.
+On a fresh browser profile, the application provides an initial administrator setup screen.
 
-**Do not use real institutional credentials or confidential staff information in the public demonstration.**
+The account is stored in the browser's LocalStorage and is used for the demonstration login flow.
 
----
+The prototype should be tested with sample information rather than confidential institutional personnel records.
 
-## 🔐 Security, Privacy & Deployment Boundaries
+## 🔐 Security & Data Limitations
 
-Personnel information can contain sensitive personal and employment details. A real institutional personnel system must protect this information through properly designed authentication, authorisation, storage, and audit mechanisms.
+Personnel records may contain sensitive personal and employment information. A real institutional system must protect such information through secure authentication, controlled access, and reliable data storage.
 
-The current prototype has important limitations.
+The current PMIS prototype has the following boundaries.
 
-### Browser-local storage
+**Browser-based persistence:** Personnel data is stored in LocalStorage. Records are tied to the browser profile and are not automatically synchronised across different devices or users.
 
-The application uses LocalStorage rather than a remote institutional database.
+**Client-side authentication:** Login credentials are stored and compared in browser-side JavaScript. The current implementation does not provide secure password hashing or server-enforced access control.
 
-This means:
+**Demonstration data:** Initial staff and organisational records are seeded as sample data. They should not be treated as verified institutional records.
 
-- Records are stored in the user's browser profile.
-- Data is not automatically shared across different devices.
-- Clearing browser data can remove stored records.
-- Browser storage is not an appropriate security boundary for confidential personnel records.
+**No central institutional database:** The current version does not connect to a central server-side personnel database.
 
-### Demonstration authentication
-
-The current login compares credentials in client-side JavaScript and stores passwords in LocalStorage without secure password hashing.
-
-This is suitable only for a controlled prototype demonstration, not production authentication.
-
-### Demo personnel records
-
-The application seeds demonstration personnel records when initialising an empty data store.
-
-These records should be treated as sample data, not verified institutional personnel information.
-
-### Production requirements
-
-Before any real institutional deployment, the system would need:
+Before real institutional deployment, the application would require:
 
 - Secure server-side authentication
-- Password hashing and secure session management
+- Proper password hashing
 - Server-enforced role-based access control
-- A protected database
-- Data validation and sanitisation
-- Audit trails for sensitive personnel changes
-- Backup and recovery procedures
-- Access restrictions for staff records and reports
+- A central database
+- Input validation and sanitisation
+- Audit trails for personnel changes
+- Secure file and document handling
+- Backup and recovery controls
 - Privacy and retention policies
 - Security testing and deployment review
 
----
+## 🚀 Future Development
 
-## 🚀 Development Roadmap
+- [ ] Introduce a secure backend and central personnel database.
+- [ ] Implement server-side authentication and role permissions.
+- [ ] Add secure staff document and attachment management.
+- [ ] Expand employment-history and promotion workflows.
+- [ ] Improve leave approval and entitlement management.
+- [ ] Add configurable training approval workflows.
+- [ ] Expand report filtering and scheduled reporting.
+- [ ] Introduce audit trails for record creation, updates and deletion.
+- [ ] Improve data validation and duplicate detection during CSV imports.
+- [ ] Add automated backup scheduling.
+- [ ] Improve mobile usability and accessibility.
+- [ ] Add automated tests for core personnel workflows.
 
-The following improvements are proposed development directions.
+## 💡 Engineering Highlights
 
-- [ ] Separate the single-file application into maintainable modules.
-- [ ] Introduce a secure backend and institutional database.
-- [ ] Implement server-enforced role-based permissions.
-- [ ] Replace browser-side password handling with secure authentication.
-- [ ] Add staff profile document and attachment management.
-- [ ] Improve leave approval and entitlement workflows.
-- [ ] Add training approval and development-history tracking.
-- [ ] Introduce configurable promotion and retirement rules.
-- [ ] Expand report filtering and export options.
-- [ ] Add audit trails for record creation, updates, and deletion.
-- [ ] Add automated backup and data recovery.
-- [ ] Improve accessibility and mobile usability.
-- [ ] Add automated tests for personnel and reporting workflows.
+This project demonstrates practical development work involving:
 
----
-
-## 🧩 Engineering Focus
-
-This project demonstrates practical work in:
-
-- Administrative dashboard design
-- Personnel record management
-- Organisational data modelling
-- Dynamic form generation
-- Search, filtering, and pagination
+- Institutional workflow modelling
+- Personnel information management
+- Hierarchical organisational data
+- Dynamic form and table rendering
+- Search, filtering and pagination
 - Browser-based data persistence
-- CSV import and export
+- Dashboard analytics and charts
+- CSV data import and export
 - PDF document generation
-- Dashboard chart visualisation
-- Responsive interface development
-
----
+- Backup and restore operations
+- Responsive administrative interface design
 
 ## 📌 Project Status
 
-ABU Library PMIS is a browser-based personnel-management prototype with multiple administrative modules and demonstration data.
+ABU Library PMIS is a multi-module personnel-management prototype developed around a university library's administrative context.
 
-It is intended to demonstrate a possible digital workflow for library workforce administration. It should not be described as an officially deployed university personnel platform or as a secure production HR system.
+It demonstrates a structured approach to staff administration, organisational management, leave and training records, and personnel reporting.
 
----
+The current browser-based architecture makes it suitable for demonstration and further development, but it should not be presented as a secure production HR platform or an officially adopted university system.
 
-## 🤝 Client Work, Ownership & Collaboration
+## 🤝 Project Ownership & Collaboration
 
-This project is presented as a client-oriented prototype developed around the ABU Library personnel-management context.
+This project is presented as client-oriented development work. Its institutional context is used to explain the application scenario and intended administrative workflows.
 
-Institutional names and contextual references are used to identify the project scenario; they do not independently establish official adoption, endorsement, or production use.
+The repository is publicly available for professional demonstration and technical review. Public access does not automatically grant permission to copy, redistribute, rebrand, modify for commercial deployment or reuse the source code.
 
-The repository is publicly available for professional demonstration and technical review. Public access does not automatically grant permission to copy, redistribute, rebrand, modify for commercial deployment, or reuse the project.
-
-For authorised adaptation, further development, or collaboration, please contact the repository maintainer to discuss the appropriate permission and contribution arrangements.
+For authorised adaptation, further development or collaboration, please contact the developer to discuss permission and contribution arrangements.
 
 Where reuse is authorised, appropriate attribution is appreciated.
 
----
-
-## 👨‍💻 About the Developer
+## 👨‍💻 Developer
 
 **Michael Adedeji Fayoyiwa**  
 Frontend Software Engineer | React.js & JavaScript | AI-Integrated & Security-Focused Web Applications
 
-- GitHub: [@FaymusMike](https://github.com/FaymusMike)
-- LinkedIn: [Michael Adedeji Fayoyiwa](https://www.linkedin.com/in/michael-adedeji-fayoyiwa/)
-- Email: [fayosmichael@gmail.com](mailto:fayosmichael@gmail.com)
-
-I develop workflow-oriented web applications that help translate administrative processes into structured, accessible digital experiences.
+- **GitHub:** [github.com/FaymusMike](https://github.com/FaymusMike)
+- **LinkedIn:** [Michael Adedeji Fayoyiwa](https://www.linkedin.com/in/michael-adedeji-fayoyiwa/)
+- **Email:** [fayosmichael@gmail.com](mailto:fayosmichael@gmail.com)
 
 ---
 
 <p align="center">
-  <strong>ABU Library PMIS — Bringing personnel information and administrative workflows into one workspace.</strong>
+  <strong>ABU Library PMIS</strong><br />
+  Organising personnel information and workforce administration through a structured digital workspace.
 </p>
