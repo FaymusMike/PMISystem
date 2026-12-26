@@ -18,7 +18,7 @@
   &nbsp; · &nbsp;
   <a href="https://github.com/FaymusMike"><strong>Developer Profile</strong></a>
   &nbsp; · &nbsp;
-  <strong>Live Demo: Deployment URL to be confirmed</strong>
+  <a href="https://inyanglibrarypmisystem.netlify.app/"><strong>Live Demo</strong></a>
 </p>
 
 ---
